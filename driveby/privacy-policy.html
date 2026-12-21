@@ -25,7 +25,7 @@
 <main>
   <span class="mark"><span class="dot"></span>DRIVEBY</span>
   <h1>Privacy Policy</h1>
-  <div class="date">Effective July 17, 2026 · Last updated December 14, 2026</div>
+  <div class="date">Effective July 17, 2026 · Last updated December 21, 2026</div>
   <p class="lede">This Privacy Policy describes how Driveby ("Driveby," "we," "us") collects, uses, and shares information about you when you use the Driveby mobile application (the "App") and related services.</p>
   <p>By using Driveby, you agree to this Privacy Policy. If you don't agree, don't use the App.</p>
 
@@ -36,6 +36,7 @@
     <li><strong>Account</strong> — When you sign in with Apple, Apple shares your name and email address with us. You may also add a phone number if you become a host.</li>
     <li><strong>Vehicle details</strong> (drivers) — make, model, colour, and licence plate you enter when booking.</li>
     <li><strong>Listing details</strong> (hosts) — driveway address, photos, price per hour, amenities, and any description you write.</li>
+    <li><strong>Parking photos</strong> — when a driver checks out, the App asks them to photograph the empty parking space (optional); when a host reports a vehicle still parked after its booking, the App requires a photo of it. Photos are taken with the App's camera (never picked from your photo library), made smaller on your phone, and stored without the location or date data a camera adds. A photo shows the parking space and can show a vehicle and its licence plate, and sometimes the surroundings or a passer-by. With each photo we keep who took it, which booking it belongs to, and the time our server received it.</li>
     <li><strong>Payment method</strong> (drivers) — collected and processed by Stripe. We never see or store your card number, CVV, or expiration date. We store only a Stripe customer identifier that lets Stripe charge the card you saved.</li>
     <li><strong>Payout details</strong> (hosts) — collected directly by Stripe through Stripe Connect Express onboarding. We never see your bank account, tax ID, or W-9/1099 information; Stripe stores it and files 1099-Ks as required.</li>
     <li><strong>Communications</strong> — any messages you send to our support address.</li>
@@ -58,7 +59,7 @@
 
   <h2>2. How we use information</h2>
   <ul>
-    <li><strong>Provide the service</strong> — match drivers to driveways, process payments, pay hosts, send booking notifications, and enforce booking rules like the 4-minute grace period and overstay fees.</li>
+    <li><strong>Provide the service</strong> — match drivers to driveways, process payments, pay hosts, send booking notifications, and enforce booking rules like the 4-minute grace period and overstay fees. Parking photos are a time-stamped record of when a driver left and of a vehicle still parked when a host reported it; we use them to settle overstay disputes and for nothing else.</li>
     <li><strong>Legal &amp; tax</strong> — keep booking and payout records that hosts and tax authorities may need (Driveby does not collect or remit parking taxes on hosts' behalf unless the law requires it); produce Stripe-issued 1099-K forms for hosts; retain records for 7 years to comply with tax law.</li>
     <li><strong>Safety &amp; fraud prevention</strong> — detect and prevent abuse (rate-limiting bookings, flagging disputed charges).</li>
     <li><strong>Customer support</strong> — respond to your questions.</li>
@@ -69,7 +70,7 @@
   <h2>3. How we share information</h2>
   <p>We share information only in these situations:</p>
   <ul>
-    <li><strong>With the counterparty to your booking.</strong> Hosts see the driver's first name, vehicle details, and booking window. Drivers see the host's first name and the exact driveway address (unlocked 15 minutes before the booking).</li>
+    <li><strong>With the counterparty to your booking.</strong> Hosts see the driver's first name, vehicle details, and booking window. Drivers see the host's first name and the exact driveway address (unlocked 15 minutes before the booking). The driver and the host of a booking both see both of its parking photos, with their times. Nobody else can see them, apart from Driveby when resolving a dispute; they are kept in private storage and shown in the App only through links that expire after 5 minutes.</li>
     <li><strong>With Stripe</strong> to process payments and payouts, including the amount, currency, and metadata identifying the booking. Stripe's privacy practices are governed by <a href="https://stripe.com/privacy">Stripe's Privacy Policy</a>.</li>
     <li><strong>With Supabase</strong>, our infrastructure provider, which hosts the database and serverless functions. Supabase acts as a data processor and does not use your data for its own purposes.</li>
     <li><strong>With Expo</strong> to deliver push notifications. The notification payload and your Expo push token pass through Expo's push service.</li>
@@ -83,14 +84,15 @@
   <ul>
     <li><strong>Notifications</strong> — you can disable push notifications in iOS Settings → Notifications → Driveby.</li>
     <li><strong>Location</strong> — you can disable location permission for the App; the map will still load but won't centre on your position.</li>
-    <li><strong>Account deletion</strong> — Profile → Delete account. This removes your personally identifiable information (name, email, phone, vehicle plate) but retains your booking history and payment records for <strong>7 years</strong> as required by tax law, keyed only by an anonymised user id.</li>
+    <li><strong>Account deletion</strong> — Profile → Privacy &amp; data → Delete account. This removes your personally identifiable information (name, email, phone, vehicle plate) but retains your booking history and payment records for <strong>7 years</strong> as required by tax law, keyed only by an anonymised user id. Parking photos from your bookings are not deleted early when you delete your account, because each one is also the other person's record of that booking; they are deleted on the normal schedule below.</li>
+    <li><strong>Parking photos</strong> — deleted <strong>180 days after the booking closes</strong>, for everyone. After that we keep only the record that a photo was taken, by whom, and when, as part of the booking record. You can't delete a single parking photo from the App, because it is evidence for both sides of a booking; write to us if you think one should be removed sooner.</li>
   </ul>
 
   <h2>5. Your rights</h2>
   <p>If you are a California resident, you have rights under the CCPA including:</p>
   <ul>
     <li><strong>Right to know</strong> what personal information we've collected about you.</li>
-    <li><strong>Right to delete</strong> personal information (subject to the 7-year retention exception above).</li>
+    <li><strong>Right to delete</strong> personal information (subject to the retention rules in section 4: booking and payment records for 7 years, parking photos until 180 days after the booking ends).</li>
     <li><strong>Right to correct</strong> inaccurate information.</li>
     <li><strong>Right to opt out</strong> of the sale/sharing of personal information — Driveby does not sell or share personal information, so this right is not applicable, but you can exercise it by writing to us anyway.</li>
     <li><strong>Right to non-discrimination</strong> for exercising any of these rights.</li>
@@ -102,7 +104,7 @@
   <p>Driveby is for users 18 and older. We do not knowingly collect information from anyone under 13. If you believe we have, contact us and we'll delete it.</p>
 
   <h2>7. Security</h2>
-  <p>We use industry-standard measures (TLS in transit, encrypted at rest via Supabase and Stripe, row-level access control) to protect your information. No system is perfectly secure; if we learn of a breach affecting your data, we will notify you as required by law.</p>
+  <p>We use industry-standard measures (TLS in transit, encrypted at rest via Supabase and Stripe, row-level access control, private storage for parking photos) to protect your information. No system is perfectly secure; if we learn of a breach affecting your data, we will notify you as required by law.</p>
 
   <h2>8. Changes to this Policy</h2>
   <p>We may update this Policy. Material changes will be announced in the App and, where practical, by push notification. The "Last Updated" date at the top always reflects the current version.</p>
