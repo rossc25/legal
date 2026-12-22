@@ -25,23 +25,23 @@
 <main>
   <span class="mark"><span class="dot"></span>DRIVEBY</span>
   <h1>Terms of Service</h1>
-  <div class="date">Effective December 14, 2026 · Last updated December 22, 2026</div>
+  <div class="date">Effective December 14, 2026 · Last updated December 23, 2026</div>
   <p class="lede">These Terms of Service ("Terms") form a legal contract between you and Driveby ("Driveby," "we," "us"). They govern your use of the Driveby mobile application (the "App") and related services (together, the "Service").</p>
   <p><strong>By using the Service, you agree to these Terms and to our <a href="./privacy-policy.html">Privacy Policy</a>. If you don't agree, don't use the Service.</strong></p>
   <p><strong>READ SECTIONS 13, 14, AND 16 CAREFULLY — Section 13 (assumption of risk) and Section 14 (indemnification) affect your legal rights and responsibilities, and Section 16 requires you to resolve disputes through binding individual arbitration and waives your right to a jury or class action.</strong></p>
 
   <h2>1. Who can use Driveby</h2>
   <p>You must be at least 18 years old and able to enter into a binding contract in your jurisdiction. You must sign in with a valid Apple ID. You must not have been previously suspended from the Service.</p>
-  <p>Hosts must additionally own or have lawful authority to rent out the driveway they list, complete Stripe Connect Express onboarding (including tax identification), and comply with all applicable laws and rules where the driveway is located — including any zoning, permit, homeowner-association, or lease restrictions on renting a driveway for short-term parking, and any tax obligations on their parking income (see §8).</p>
+  <p>Hosts must additionally own or have lawful authority to rent out the driveway they list, complete Stripe's onboarding for their payout account (identity, bank account and tax identification) and accept Stripe's terms for it, and comply with all applicable laws and rules where the driveway is located — including any zoning, permit, homeowner-association, or lease restrictions on renting a driveway for short-term parking, and any tax obligations on their parking income (see §8).</p>
 
   <h2>2. What Driveby is (and isn't)</h2>
   <p>Driveby is a two-sided marketplace that connects drivers who need short-term parking with hosts who own private driveways. Driveby is a <strong>technology platform</strong>. Driveby is not a party to any transaction between a driver and a host, does not own or operate any driveway, and does not provide parking services itself.</p>
-  <p>Because we collect payment from the driver and pay the host through Stripe, we act as a limited payment collection agent for the host. We do not collect or remit taxes on hosts' behalf except where the law requires us to (see §8).</p>
+  <p><strong>The host is the seller.</strong> A driver's payment for a booking is made to the host, on the host's own Stripe account; Stripe processes it, and Driveby receives its service fee from it. Driveby does not hold drivers' payments or hosts' funds. On a card statement the payment appears as "DRIVEBY" followed by the area of the spot. We do not collect or remit taxes on hosts' behalf except where the law requires us to (see §8).</p>
 
   <h2>3. Bookings</h2>
 
   <h3>3.1 Instant book vs. approval</h3>
-  <p>Some listings book instantly on payment. Others require host approval. Every booking is paid in full up front, whatever its start date: an instant booking is charged when it is made; for an approval booking the driver's payment method is authorized when they request it and charged when the host accepts, and if the host declines or does not accept within 10 minutes, the authorization is released and no charge is made. If your card cannot be charged, no booking is made.</p>
+  <p>Some listings book instantly on payment. Others require host approval. Every booking is paid in full up front, whatever its start date: an instant booking is charged when it is made; for an approval booking the driver's payment method is authorized when they request it and charged when the host accepts. The host has until 24 hours before the start to accept or decline; for a stay that starts less than 26 hours after the request, until 2 hours before the start; and in any case no longer than 6 days after the request, the longest a card authorization can be held. A request must start at least 3 hours after it is made. If the host declines or does not answer in time, the request lapses, the authorization is released and no charge is made. If your card cannot be charged, no booking is made.</p>
 
   <h3>3.2 Time windows, grace, check-out, and overstay</h3>
   <p>Bookings are for a specific time window chosen by the driver: a number of hours, a number of days (each day is 24 hours from the start time), or one month (30 days from the start time), as the host offers. A month booking is paid in full when it is confirmed, covers one 30-day period, and does not renew; to keep the spot afterwards, book it again. Hosts may limit when their spot can be booked: always, until a date, or only on certain dates, and on certain days of the week and hours, with a longest stay; a booking must fall wholly within those limits, and times are the spot's local time. Drivers may arrive at the start of the window and must leave by the end. A <strong>4-minute grace period</strong> follows the scheduled end. For a day or month booking, grace, check-out and the overstay rules below apply at the end of the whole stay.</p>
@@ -95,25 +95,26 @@
   <ul>
     <li><strong>Parking cost</strong> — the host's price: their hourly rate × the hours, their daily rate × the days, or their monthly price.</li>
     <li><strong>Service fee</strong> — goes to Driveby to operate the platform: a flat $1.99 on an hourly booking; on a day or month booking, 10% of the parking price, rounded to the nearest cent and never less than $1.99.</li>
-    <li><strong>Card processing</strong> — the card network's fee, so that the host's price and the service fee arrive in full: the total is (parking cost + service fee + $0.30) ÷ (1 − 2.9%), rounded up to the cent, and this line is the difference. It is not refunded on a cancellation.</li>
+    <li><strong>Card processing</strong> — Stripe's card fee, which Stripe takes from the host's account, so that the host's price and the service fee arrive in full: the total is (parking cost + service fee + $0.30) ÷ (1 − 2.9%), rounded up to the cent, and this line is the difference. It is not refunded on a cancellation.</li>
   </ul>
   <p>The parking cost is the host's price. Driveby does not add a separate tax line; any tax a host owes on that price is the host's responsibility (see §8).</p>
   <p>For the driver's <strong>first booking</strong>, they authorize Driveby (via Stripe) to save their card for future off-session charges as described in §7.2.</p>
 
   <h3>7.2 Off-session overstay charges — YOU CONSENT NOW</h3>
-  <p>By making a booking, you (the driver) authorize Driveby to charge the payment method on file, without further action from you, for:</p>
+  <p>By making a booking, you (the driver) authorize Driveby to charge the payment method on file, without further action from you, on the host's behalf and to the host's Stripe account, for:</p>
   <ul>
     <li>Overstay fees accrued after the 4-minute grace period ends, as described in §3.2, calculated at $0.40 per minute rounded up. A fee applies only when the host reports your vehicle still parked with a photo taken at the time, as §3.2 describes.</li>
     <li>Any refund reversal, chargeback fee, or other amount you owe to a host or Driveby under these Terms.</li>
   </ul>
   <p>Overstay charges post to your card automatically when the booking closes. You will receive a push notification with the amount charged.</p>
-  <p>If your card declines an overstay charge, the amount owed is recorded and we may attempt collection through other lawful means, including limiting your ability to book until the balance is cleared. You are not personally liable to the host for the shortfall; Driveby absorbs the collection risk.</p>
+  <p>If your card declines an overstay charge, the amount owed is recorded and we may attempt collection through other lawful means, including limiting your ability to book until the balance is cleared. Driveby does not pay the host an overstay fee it could not collect.</p>
 
   <h3>7.3 Refunds and disputes</h3>
-  <p>Refunds for eligible cancellations (§3.3) are issued to the original payment method within 5–10 business days. If you dispute a charge with your card issuer, we will investigate and may pause your account pending resolution. Repeat chargebacks are grounds for termination.</p>
+  <p>Refunds for eligible cancellations (§3.3) are made from the host's Stripe account to the original payment method within 5–10 business days. For a full refund, Driveby returns its service fee to the host's account to fund it; for a half refund, Driveby keeps its service fee. Card processing is never refunded.</p>
+  <p>If you dispute a charge with your card issuer, the dispute is about a payment to the host: Stripe takes the disputed amount and its dispute fee from the host's account while the issuer decides, and Driveby does not return its service fee because of a dispute. We will help both sides with the booking's records (times, check-out, photos) and may pause the driver's account pending resolution. Repeat chargebacks are grounds for termination.</p>
 
   <h3>7.4 Host payouts</h3>
-  <p>Drivers' payment, less the service fee and card processing, is transferred to the host's connected Stripe account: the host receives their price in full. Stripe then pays the host's bank account on Stripe's payout schedule, which Stripe sets and shows in the host's Stripe dashboard; a host's first payout can take longer. Driveby does not hold host funds and does not charge a payout fee.</p>
+  <p>A driver's payment is made on the host's own Stripe account. Stripe takes its card fee there, which the card processing line covers, and Driveby receives the service fee: the host receives their price in full. An overstay fee is the host's in full, less Stripe's card fee on it. Stripe then pays the host's bank account on Stripe's payout schedule; a host's first payout can take longer. Stripe, not Driveby, is responsible for the host's account, its payouts and any losses on it under Stripe's terms. Driveby does not hold host funds and does not charge a payout fee.</p>
   <p><strong>During the launch promotional period</strong>, a host's first booking (the first one that is not cancelled) carries no service fee for Driveby if it is an hourly booking: the host receives the parking price and the service fee (card processing still covers the card fee). If a host's first booking is a day or month booking, the service fee applies in full and the promotion ends. Every later booking carries the standard service fee.</p>
 
   <h2>8. Taxes</h2>
